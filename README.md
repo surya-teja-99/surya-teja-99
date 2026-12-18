@@ -1,4 +1,4 @@
-I build LLM-powered applications and the infrastructure behind them — agentic RAG pipelines, AI agent workflows, and ML systems (compilers, accelerators, distributed training) that make large models practical to run.
+I build LLM-powered applications and the infrastructure behind them — agentic RAG pipelines, AI agent workflows, and ML systems (compilers, accelerators, distributed training) that make large models practical to run. I earned my M.S. in Computer Science from Stevens Institute of Technology.
 
 ## Tech stack
 
